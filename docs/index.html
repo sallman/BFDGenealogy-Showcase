@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BFD Genealogy — Family Images and Charts</title>
+  <meta name="description" content="Family genealogy images, photographs, and charts.">
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: #25231f;
+      background: #f7f6f2;
+    }
+
+    body {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 4rem;
+      line-height: 1.55;
+    }
+
+    header {
+      margin-bottom: 2rem;
+      padding-bottom: 1.25rem;
+      border-bottom: 1px solid #d9d5cc;
+    }
+
+    h1, h2, p { margin-top: 0; }
+
+    h1 {
+      margin-bottom: 0.5rem;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2rem, 5vw, 3rem);
+      font-weight: 600;
+    }
+
+    .intro { max-width: 68ch; color: #514d45; }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+      gap: 1.25rem;
+    }
+
+    figure {
+      display: flex;
+      flex-direction: column;
+      margin: 0;
+      padding: 0.85rem;
+      overflow: hidden;
+      background: #fff;
+      border: 1px solid #dedbd3;
+      border-radius: 0.65rem;
+      box-shadow: 0 2px 8px rgb(30 25 15 / 5%);
+    }
+
+    figure a { color: inherit; }
+
+    figure img {
+      display: block;
+      width: 100%;
+      max-height: 32rem;
+      object-fit: contain;
+      background: #f1f0ec;
+      border-radius: 0.35rem;
+    }
+
+    figcaption { padding: 0.8rem 0.15rem 0.2rem; }
+    figcaption strong { display: block; margin-bottom: 0.2rem; }
+    figcaption span { color: #625e56; font-size: 0.92rem; }
+
+    .text-document {
+      margin-top: 2rem;
+      padding: 1rem 1.1rem;
+      background: #fff;
+      border-left: 4px solid #74644d;
+    }
+
+    .text-document a { color: #51452f; }
+    footer { margin-top: 2.5rem; color: #625e56; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>BFD Genealogy</h1>
+    <p class="intro">A small collection of family photographs, genealogy charts, and historical records.</p>
+  </header>
+
+  <main>
+    <section aria-labelledby="gallery-heading">
+      <h2 id="gallery-heading">Gallery</h2>
+      <div class="gallery">
+        <figure>
+          <a href="bfd1.png"><img src="bfd1.png" alt="BFD1 genealogy image"></a>
+          <figcaption><strong>BFD1</strong><span>Open the full-size image.</span></figcaption>
+        </figure>
+
+        <figure>
+          <a href="BWMattieAndDaughters.jpg"><img src="BWMattieAndDaughters.jpg" alt="Mattie and her daughters, black-and-white photograph"></a>
+          <figcaption><strong>Mattie and Daughters</strong><span>Black-and-white photograph.</span></figcaption>
+        </figure>
+
+        <figure>
+          <a href="chart.png"><img src="chart.png" alt="Genealogy chart"></a>
+          <figcaption><strong>Family Chart</strong><span>Open the full-size chart.</span></figcaption>
+        </figure>
+
+        <figure>
+          <a href="MattieAndDaughters.JPG"><img src="MattieAndDaughters.JPG" alt="Mattie and her daughters, color photograph"></a>
+          <figcaption><strong>Mattie and Daughters</strong><span>Color photograph.</span></figcaption>
+        </figure>
+
+        <figure>
+          <a href="Page28.jpg"><img src="Page28.jpg" alt="Image of page 28 from a family-history document"></a>
+          <figcaption><strong>Page 28</strong><span>Open the full-size page image.</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="text-document" aria-labelledby="transcription-heading">
+      <h2 id="transcription-heading">Related text</h2>
+      <p><a href="Page28.txt">Read the text transcription for Page 28</a>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Image and transcription filenames are linked directly so they can also be viewed or downloaded individually.</p>
+  </footer>
+</body>
+</html>
